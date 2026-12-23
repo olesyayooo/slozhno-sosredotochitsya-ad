@@ -2,3 +2,23 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --page-background-image: url("../images/cover-image-dark.png");
+  --page-backgroung-color:  #00008B;
+  --accent-color: #FF0070;
+  --header-color: #FF0070;
+  --rec-display: flex;
+  --naming-color: #DB00FF;
+  --title-color: #000028;
+  --theme-text-color: #F1B2CE;
+  --content-gap: 50px;
+  --page-gap: 40px;
+  --smaller-font-weight: 400;
+  --spacing-sm: 10px;
+  --spacing-md: 20px;
+  --rec-sizing: 9px;
+  --decorated-zone-position: 25px;
+  --rec-gap: 10px;
+  --spacing-menu: 10px;
+  --button-hover-color: #FF007066;
+}
